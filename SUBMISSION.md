@@ -1,7 +1,7 @@
-# Superteam Earn submission draft — Long Tail: Analytics, Data & Media
+# Superteam Earn submission — Long Tail: Analytics, Data & Media
 
-**DO NOT FILE YET** — pending: GitHub Pages enabled + verified, demo
-video uploaded, screenshots added. Latest-submit target: 2026-12-14.
+**Status:** Pages live + verified, demo video uploaded (YouTube unlisted),
+screenshots added. User approved filing 2026-12-07. Latest-submit target: 2026-12-14.
 Listing: https://superteam.fun/earn/listing/long-tail-analytics-data-and-media-with-coingecko-data/
 Submit via the human account @courageous-maroon-33.
 
@@ -60,10 +60,9 @@ not investment advice.
 
 ## Links
 - **Live demo:** https://rongt9161-oss.github.io/coingecko-risk-radar/
-  _(enable Pages + verify before filing)_
 - **GitHub repo:** https://github.com/rongt9161-oss/coingecko-risk-radar
-- **Demo video (≤3 min):** _(YouTube unlisted link — to be recorded:
-  leaderboard → one token's memo → digest)_
+- **Demo video (≤3 min):** https://www.youtube.com/watch?v=KK7YOlotClI
+  (YouTube, unlisted; leaderboard → one token's memo → digest)
 - **Today's digest (in repo):**
   https://github.com/rongt9161-oss/coingecko-risk-radar/blob/main/reports/2026-12-07/digest.md
 
