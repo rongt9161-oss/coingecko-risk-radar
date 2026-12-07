@@ -1,0 +1,1751 @@
+{
+  "kind": "long-tail-risk-radar-board",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T08:52:44.376Z",
+  "universeSource": "coingecko-onchain-trending-pools",
+  "rows": [
+    {
+      "id": "ava-ai",
+      "name": "Ava AI",
+      "symbol": "AVA",
+      "mint": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+      "anchor": false,
+      "universeLabel": "trending pool: AVA / SOL",
+      "pool": {
+        "name": "AVA / SOL",
+        "reserveUsd": 1025370.7161,
+        "volume24hUsd": 9766217.30206295
+      },
+      "safety": 41,
+      "risk": 59,
+      "scoreRaw": 41,
+      "scoreOutOf": 100,
+      "verdict": "HIGHER RISK PROFILE — multiple failed checks; treat with caution.",
+      "reason": "Top-10 accounts hold 77.0% of supply — heavy concentration in a few wallets.",
+      "facts": {
+        "id": "ava-ai",
+        "name": "Ava AI",
+        "symbol": "AVA",
+        "mint": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+        "genesisDate": null,
+        "marketCapRank": 1130,
+        "priceUsd": 0.00874303,
+        "marketCapUsd": 8735969,
+        "fullyDilutedValuationUsd": 8735969,
+        "volume24hUsd": 17914530,
+        "circulatingSupply": 999189782.748811,
+        "totalSupply": 999189782.748811,
+        "athUsd": 0.331799,
+        "athChangePct": -97.36496,
+        "change24hPct": -1.58013,
+        "change30dPct": 34.0626,
+        "marketCount": 16,
+        "communityScore": null,
+        "developerScore": null,
+        "watchlistUsers": 6630,
+        "sentimentUpPct": 75,
+        "homepage": "https://www.holoworld.com/",
+        "volatility90d": 2.8999208463076886,
+        "maxDrawdown90d": -0.5506639692440358,
+        "days": 91,
+        "firstClose": 0.00868761980477474,
+        "lastClose": 0.008756295366776651
+      },
+      "holderShares": {
+        "top1Share": 0.17366199999999998,
+        "top10Share": 0.769525,
+        "top20Share": null,
+        "accountsSeen": 10,
+        "source": "coingecko-onchain"
+      },
+      "mintInfo": {
+        "decimals": 6,
+        "supplyRaw": "999189782748811",
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "scoreBreakdown": {
+        "Market & liquidity": 15,
+        "Price behaviour": 5,
+        "Holder concentration": 6.3,
+        "Mint & freeze safety": 15,
+        "Community interest": 0
+      },
+      "scoreWeights": {
+        "Market & liquidity": 30,
+        "Price behaviour": 20,
+        "Holder concentration": 25,
+        "Mint & freeze safety": 15,
+        "Community interest": 10
+      },
+      "checks": [
+        {
+          "name": "Market capitalisation",
+          "section": "Market & liquidity",
+          "status": "fail",
+          "value": 8735969,
+          "detail": "< $100M — small-cap, high slippage risk.",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "24h volume / market cap",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 2.0506631834430733,
+          "detail": "205.07% daily turnover (pass ≥ 5%, warn ≥ 1%).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Listed markets (tickers)",
+          "section": "Market & liquidity",
+          "status": "warn",
+          "value": 16,
+          "detail": "Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10).",
+          "source": "CoinGecko tickers"
+        },
+        {
+          "name": "Annualised volatility (90d)",
+          "section": "Price behaviour",
+          "status": "fail",
+          "value": 2.8999208463076886,
+          "detail": "290% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "Max drawdown (90d)",
+          "section": "Price behaviour",
+          "status": "warn",
+          "value": -0.5506639692440358,
+          "detail": "-55.1% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "30d price change",
+          "section": "Price behaviour",
+          "status": "info",
+          "value": 34.0626,
+          "detail": "+34.1% over 30 days (informational, not scored as good/bad).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Top-10 accounts share of supply",
+          "section": "Holder concentration",
+          "status": "fail",
+          "value": 0.769525,
+          "detail": "77.0% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Largest account share",
+          "section": "Holder concentration",
+          "status": "warn",
+          "value": 0.17366199999999998,
+          "detail": "17.4% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Mint authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — no one can mint new supply.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "Freeze authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — holders cannot be frozen out of their tokens.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "CoinGecko watchlist users",
+          "section": "Community interest",
+          "status": "fail",
+          "value": 6630,
+          "detail": "6,630 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k).",
+          "source": "CoinGecko coin data"
+        },
+        {
+          "name": "CoinGecko sentiment votes (up)",
+          "section": "Community interest",
+          "status": "info",
+          "value": 75,
+          "detail": "75% of CoinGecko votes are positive (informational — vote counts can be small).",
+          "source": "CoinGecko coin data"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CoinGecko coin by Solana contract",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/solana/contract/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+          "fetchedAt": "2026-12-07T08:51:23.176Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/ava-ai/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-07T08:51:23.484Z",
+          "fromCache": false
+        },
+        {
+          "label": "Solana RPC getAccountInfo (mint)",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-07T08:51:24.106Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko onchain top_holders",
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump/top_holders",
+          "fetchedAt": "2026-12-07T08:51:37.726Z",
+          "fromCache": false
+        }
+      ],
+      "generatedAt": "2026-12-07T08:51:37.727Z",
+      "memoMarkdown": "# Due-Diligence Memo — Ava AI (AVA)\n\nGenerated: 2026-12-07T08:51:37.727Z\nSolana mint: `DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump`\nCoinGecko id: `ava-ai` · market-cap rank #1130\n\n## Verdict\n**Score: 41 points / 100 — HIGHER RISK PROFILE — multiple failed checks; treat with caution.**\n\n| Section | Weight | Points |\n|---|---|---|\n| Market & liquidity | 30 | 15 |\n| Price behaviour | 20 | 5 |\n| Holder concentration | 25 | 6.3 |\n| Mint & freeze safety | 15 | 15 |\n| Community interest | 10 | 0 |\n\n## Key figures\n- Price: $0.00874 (24h -1.6%, 30d 34.1%)\n- Market cap: $8,735,969 · FDV: $8,735,969 · 24h volume: $17,914,530\n- ATH: $0.332 (-97.4% from ATH)\n- 90d annualised volatility: 290% · max drawdown 90d: -55.1% (91 daily closes)\n- Holder concentration: top-1 17.4% · top-10 77.0% · top-20 n/a (source publishes top 10 accounts) of supply\n- Mint authority: renounced (null) · Freeze authority: renounced (null) · decimals 6\n\n## Checklist\n| Check | Section | Status | Detail |\n|---|---|---|---|\n| Market capitalisation | Market & liquidity | FAIL | < $100M — small-cap, high slippage risk. |\n| 24h volume / market cap | Market & liquidity | PASS | 205.07% daily turnover (pass ≥ 5%, warn ≥ 1%). |\n| Listed markets (tickers) | Market & liquidity | WARN | Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10). |\n| Annualised volatility (90d) | Price behaviour | FAIL | 290% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%). |\n| Max drawdown (90d) | Price behaviour | WARN | -55.1% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%). |\n| 30d price change | Price behaviour | INFO | +34.1% over 30 days (informational, not scored as good/bad). |\n| Top-10 accounts share of supply | Holder concentration | FAIL | 77.0% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people. |\n| Largest account share | Holder concentration | WARN | 17.4% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people. |\n| Mint authority | Mint & freeze safety | PASS | Renounced — no one can mint new supply. |\n| Freeze authority | Mint & freeze safety | PASS | Renounced — holders cannot be frozen out of their tokens. |\n| CoinGecko watchlist users | Community interest | FAIL | 6,630 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k). |\n| CoinGecko sentiment votes (up) | Community interest | INFO | 75% of CoinGecko votes are positive (informational — vote counts can be small). |\n\n## Notes & caveats\n- Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.\n- Scores are a transparent rules checklist over public data — a research aid, not investment advice.\n- Data: CoinGecko API and Solana mainnet RPC. Figures are as of the fetch timestamps listed under Sources.\n\n## Sources\n- CoinGecko coin by Solana contract: https://pro-api.coingecko.com/api/v3/coins/solana/contract/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump — fetched 2026-12-07T08:51:23.176Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/ava-ai/market_chart?vs_currency=usd&days=90 — fetched 2026-12-07T08:51:23.484Z\n- Solana RPC getAccountInfo (mint): https://api.mainnet-beta.solana.com — fetched 2026-12-07T08:51:24.106Z\n- CoinGecko onchain top_holders: https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump/top_holders — fetched 2026-12-07T08:51:37.726Z\n\nData provided by CoinGecko API and Solana mainnet RPC."
+    },
+    {
+      "id": "blip",
+      "name": "Blip",
+      "symbol": "BLIP",
+      "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+      "anchor": false,
+      "universeLabel": "trending pool: Blip / WBTC",
+      "pool": {
+        "name": "Blip / WBTC",
+        "reserveUsd": 54668.6129,
+        "volume24hUsd": 2954407.57246749
+      },
+      "safety": 50,
+      "risk": 50,
+      "scoreRaw": 40,
+      "scoreOutOf": 80,
+      "verdict": "HIGHER RISK PROFILE — multiple failed checks; treat with caution.",
+      "reason": "Only 3 listed markets on CoinGecko — few places to trade or exit.",
+      "facts": {
+        "id": "blip",
+        "name": "Blip",
+        "symbol": "BLIP",
+        "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+        "genesisDate": null,
+        "marketCapRank": null,
+        "priceUsd": 0.00034175,
+        "volume24hUsd": 4516366,
+        "circulatingSupply": null,
+        "totalSupply": null,
+        "athUsd": 0.00037285,
+        "athChangePct": -8.34135,
+        "change24hPct": null,
+        "change30dPct": null,
+        "marketCount": 3,
+        "communityScore": null,
+        "developerScore": null,
+        "watchlistUsers": 6,
+        "sentimentUpPct": 100,
+        "homepage": "https://blipcards.app/"
+      },
+      "holderShares": {
+        "top1Share": 0.08612600000000001,
+        "top10Share": 0.21056200000000003,
+        "top20Share": null,
+        "accountsSeen": 10,
+        "source": "coingecko-onchain"
+      },
+      "mintInfo": {
+        "decimals": 6,
+        "supplyRaw": "946388303412427",
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "scoreBreakdown": {
+        "Market & liquidity": 0,
+        "Price behaviour": null,
+        "Holder concentration": 25,
+        "Mint & freeze safety": 15,
+        "Community interest": 0
+      },
+      "scoreWeights": {
+        "Market & liquidity": 30,
+        "Price behaviour": 20,
+        "Holder concentration": 25,
+        "Mint & freeze safety": 15,
+        "Community interest": 10
+      },
+      "checks": [
+        {
+          "name": "Market capitalisation",
+          "section": "Market & liquidity",
+          "status": "info",
+          "value": null,
+          "detail": "Not reported by CoinGecko.",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Listed markets (tickers)",
+          "section": "Market & liquidity",
+          "status": "fail",
+          "value": 3,
+          "detail": "Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10).",
+          "source": "CoinGecko tickers"
+        },
+        {
+          "name": "Top-10 accounts share of supply",
+          "section": "Holder concentration",
+          "status": "pass",
+          "value": 0.21056200000000003,
+          "detail": "21.1% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Largest account share",
+          "section": "Holder concentration",
+          "status": "pass",
+          "value": 0.08612600000000001,
+          "detail": "8.6% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Mint authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — no one can mint new supply.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "Freeze authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — holders cannot be frozen out of their tokens.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "CoinGecko watchlist users",
+          "section": "Community interest",
+          "status": "fail",
+          "value": 6,
+          "detail": "6 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k).",
+          "source": "CoinGecko coin data"
+        },
+        {
+          "name": "CoinGecko sentiment votes (up)",
+          "section": "Community interest",
+          "status": "info",
+          "value": 100,
+          "detail": "100% of CoinGecko votes are positive (informational — vote counts can be small).",
+          "source": "CoinGecko coin data"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CoinGecko coin by Solana contract",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/solana/contract/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+          "fetchedAt": "2026-12-07T08:50:05.249Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/blip/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-07T08:50:05.573Z",
+          "fromCache": false
+        },
+        {
+          "label": "Solana RPC getAccountInfo (mint)",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-07T08:50:06.050Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko onchain top_holders",
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump/top_holders",
+          "fetchedAt": "2026-12-07T08:50:19.916Z",
+          "fromCache": false
+        }
+      ],
+      "generatedAt": "2026-12-07T08:50:19.944Z",
+      "memoMarkdown": "# Due-Diligence Memo — Blip (BLIP)\n\nGenerated: 2026-12-07T08:50:19.944Z\nSolana mint: `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`\nCoinGecko id: `blip`\n\n## Verdict\n**Score: 40 points (of 80 available — sections without data are excluded, see checklist) — HIGHER RISK PROFILE — multiple failed checks; treat with caution.**\n\n| Section | Weight | Points |\n|---|---|---|\n| Market & liquidity | 30 | 0 |\n| Price behaviour | 20 | n/a |\n| Holder concentration | 25 | 25 |\n| Mint & freeze safety | 15 | 15 |\n| Community interest | 10 | 0 |\n\n## Key figures\n- Price: $0.000342 (24h n/a, 30d n/a)\n- Market cap: n/a · FDV: n/a · 24h volume: $4,516,366\n- ATH: $0.000373 (-8.3% from ATH)\n- Holder concentration: top-1 8.6% · top-10 21.1% · top-20 n/a (source publishes top 10 accounts) of supply\n- Mint authority: renounced (null) · Freeze authority: renounced (null) · decimals 6\n\n## Checklist\n| Check | Section | Status | Detail |\n|---|---|---|---|\n| Market capitalisation | Market & liquidity | INFO | Not reported by CoinGecko. |\n| Listed markets (tickers) | Market & liquidity | FAIL | Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10). |\n| Top-10 accounts share of supply | Holder concentration | PASS | 21.1% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people. |\n| Largest account share | Holder concentration | PASS | 8.6% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people. |\n| Mint authority | Mint & freeze safety | PASS | Renounced — no one can mint new supply. |\n| Freeze authority | Mint & freeze safety | PASS | Renounced — holders cannot be frozen out of their tokens. |\n| CoinGecko watchlist users | Community interest | FAIL | 6 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k). |\n| CoinGecko sentiment votes (up) | Community interest | INFO | 100% of CoinGecko votes are positive (informational — vote counts can be small). |\n\n## Notes & caveats\n- Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.\n- Scores are a transparent rules checklist over public data — a research aid, not investment advice.\n- Data: CoinGecko API and Solana mainnet RPC. Figures are as of the fetch timestamps listed under Sources.\n\n## Sources\n- CoinGecko coin by Solana contract: https://pro-api.coingecko.com/api/v3/coins/solana/contract/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump — fetched 2026-12-07T08:50:05.249Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/blip/market_chart?vs_currency=usd&days=90 — fetched 2026-12-07T08:50:05.573Z\n- Solana RPC getAccountInfo (mint): https://api.mainnet-beta.solana.com — fetched 2026-12-07T08:50:06.050Z\n- CoinGecko onchain top_holders: https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump/top_holders — fetched 2026-12-07T08:50:19.916Z\n\nData provided by CoinGecko API and Solana mainnet RPC."
+    },
+    {
+      "id": "quantum-inu-2",
+      "name": "Quantum Inu",
+      "symbol": "QI",
+      "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+      "anchor": false,
+      "universeLabel": "trending pool: QI / SOL",
+      "pool": {
+        "name": "QI / SOL",
+        "reserveUsd": 102939.397,
+        "volume24hUsd": 505578.670679565
+      },
+      "safety": 50,
+      "risk": 50,
+      "scoreRaw": 50,
+      "scoreOutOf": 100,
+      "verdict": "MIXED PROFILE — material risks flagged below; deeper manual review warranted.",
+      "reason": "Market cap is only $808.3K — small-cap, thin books, high slippage risk.",
+      "facts": {
+        "id": "quantum-inu-2",
+        "name": "Quantum Inu",
+        "symbol": "QI",
+        "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+        "genesisDate": null,
+        "marketCapRank": 2915,
+        "priceUsd": 0.00085207,
+        "marketCapUsd": 808260,
+        "fullyDilutedValuationUsd": 808260,
+        "volume24hUsd": 714336,
+        "circulatingSupply": 952605721.014152,
+        "totalSupply": 952605721.014152,
+        "athUsd": 0.00384711,
+        "athChangePct": -77.85155,
+        "change24hPct": 24.4033,
+        "change30dPct": 521.06642,
+        "marketCount": 9,
+        "communityScore": null,
+        "developerScore": null,
+        "watchlistUsers": 83,
+        "sentimentUpPct": 100,
+        "homepage": "https://pump.fun/coin/8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+        "volatility90d": 8.311426737340588,
+        "maxDrawdown90d": -0.9644245465909741,
+        "days": 59,
+        "firstClose": 0.002304711827851057,
+        "lastClose": 0.0008484732008264152
+      },
+      "holderShares": {
+        "top1Share": 0.06432500000000001,
+        "top10Share": 0.24677899999999997,
+        "top20Share": null,
+        "accountsSeen": 10,
+        "source": "coingecko-onchain"
+      },
+      "mintInfo": {
+        "decimals": 6,
+        "supplyRaw": "952605721014152",
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "scoreBreakdown": {
+        "Market & liquidity": 10,
+        "Price behaviour": 0,
+        "Holder concentration": 25,
+        "Mint & freeze safety": 15,
+        "Community interest": 0
+      },
+      "scoreWeights": {
+        "Market & liquidity": 30,
+        "Price behaviour": 20,
+        "Holder concentration": 25,
+        "Mint & freeze safety": 15,
+        "Community interest": 10
+      },
+      "checks": [
+        {
+          "name": "Market capitalisation",
+          "section": "Market & liquidity",
+          "status": "fail",
+          "value": 808260,
+          "detail": "< $100M — small-cap, high slippage risk.",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "24h volume / market cap",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 0.8837948184989979,
+          "detail": "88.38% daily turnover (pass ≥ 5%, warn ≥ 1%).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Listed markets (tickers)",
+          "section": "Market & liquidity",
+          "status": "fail",
+          "value": 9,
+          "detail": "Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10).",
+          "source": "CoinGecko tickers"
+        },
+        {
+          "name": "Annualised volatility (90d)",
+          "section": "Price behaviour",
+          "status": "fail",
+          "value": 8.311426737340588,
+          "detail": "831% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "Max drawdown (90d)",
+          "section": "Price behaviour",
+          "status": "fail",
+          "value": -0.9644245465909741,
+          "detail": "-96.4% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "30d price change",
+          "section": "Price behaviour",
+          "status": "info",
+          "value": 521.06642,
+          "detail": "+521.1% over 30 days (informational, not scored as good/bad).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Top-10 accounts share of supply",
+          "section": "Holder concentration",
+          "status": "pass",
+          "value": 0.24677899999999997,
+          "detail": "24.7% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Largest account share",
+          "section": "Holder concentration",
+          "status": "pass",
+          "value": 0.06432500000000001,
+          "detail": "6.4% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Mint authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — no one can mint new supply.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "Freeze authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — holders cannot be frozen out of their tokens.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "CoinGecko watchlist users",
+          "section": "Community interest",
+          "status": "fail",
+          "value": 83,
+          "detail": "83 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k).",
+          "source": "CoinGecko coin data"
+        },
+        {
+          "name": "CoinGecko sentiment votes (up)",
+          "section": "Community interest",
+          "status": "info",
+          "value": 100,
+          "detail": "100% of CoinGecko votes are positive (informational — vote counts can be small).",
+          "source": "CoinGecko coin data"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CoinGecko coin by Solana contract",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/solana/contract/8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+          "fetchedAt": "2026-12-07T08:50:21.446Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/quantum-inu-2/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-07T08:50:21.785Z",
+          "fromCache": false
+        },
+        {
+          "label": "Solana RPC getAccountInfo (mint)",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-07T08:50:22.552Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko onchain top_holders",
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ/top_holders",
+          "fetchedAt": "2026-12-07T08:50:36.361Z",
+          "fromCache": false
+        }
+      ],
+      "generatedAt": "2026-12-07T08:50:36.362Z",
+      "memoMarkdown": "# Due-Diligence Memo — Quantum Inu (QI)\n\nGenerated: 2026-12-07T08:50:36.362Z\nSolana mint: `8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ`\nCoinGecko id: `quantum-inu-2` · market-cap rank #2915\n\n## Verdict\n**Score: 50 points / 100 — MIXED PROFILE — material risks flagged below; deeper manual review warranted.**\n\n| Section | Weight | Points |\n|---|---|---|\n| Market & liquidity | 30 | 10 |\n| Price behaviour | 20 | 0 |\n| Holder concentration | 25 | 25 |\n| Mint & freeze safety | 15 | 15 |\n| Community interest | 10 | 0 |\n\n## Key figures\n- Price: $0.000852 (24h 24.4%, 30d 521.1%)\n- Market cap: $808,260 · FDV: $808,260 · 24h volume: $714,336\n- ATH: $0.00385 (-77.9% from ATH)\n- 90d annualised volatility: 831% · max drawdown 90d: -96.4% (59 daily closes)\n- Holder concentration: top-1 6.4% · top-10 24.7% · top-20 n/a (source publishes top 10 accounts) of supply\n- Mint authority: renounced (null) · Freeze authority: renounced (null) · decimals 6\n\n## Checklist\n| Check | Section | Status | Detail |\n|---|---|---|---|\n| Market capitalisation | Market & liquidity | FAIL | < $100M — small-cap, high slippage risk. |\n| 24h volume / market cap | Market & liquidity | PASS | 88.38% daily turnover (pass ≥ 5%, warn ≥ 1%). |\n| Listed markets (tickers) | Market & liquidity | FAIL | Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10). |\n| Annualised volatility (90d) | Price behaviour | FAIL | 831% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%). |\n| Max drawdown (90d) | Price behaviour | FAIL | -96.4% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%). |\n| 30d price change | Price behaviour | INFO | +521.1% over 30 days (informational, not scored as good/bad). |\n| Top-10 accounts share of supply | Holder concentration | PASS | 24.7% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people. |\n| Largest account share | Holder concentration | PASS | 6.4% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people. |\n| Mint authority | Mint & freeze safety | PASS | Renounced — no one can mint new supply. |\n| Freeze authority | Mint & freeze safety | PASS | Renounced — holders cannot be frozen out of their tokens. |\n| CoinGecko watchlist users | Community interest | FAIL | 83 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k). |\n| CoinGecko sentiment votes (up) | Community interest | INFO | 100% of CoinGecko votes are positive (informational — vote counts can be small). |\n\n## Notes & caveats\n- Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.\n- Scores are a transparent rules checklist over public data — a research aid, not investment advice.\n- Data: CoinGecko API and Solana mainnet RPC. Figures are as of the fetch timestamps listed under Sources.\n\n## Sources\n- CoinGecko coin by Solana contract: https://pro-api.coingecko.com/api/v3/coins/solana/contract/8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ — fetched 2026-12-07T08:50:21.446Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/quantum-inu-2/market_chart?vs_currency=usd&days=90 — fetched 2026-12-07T08:50:21.785Z\n- Solana RPC getAccountInfo (mint): https://api.mainnet-beta.solana.com — fetched 2026-12-07T08:50:22.552Z\n- CoinGecko onchain top_holders: https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ/top_holders — fetched 2026-12-07T08:50:36.361Z\n\nData provided by CoinGecko API and Solana mainnet RPC."
+    },
+    {
+      "id": "hokori",
+      "name": "HOKORI",
+      "symbol": "HKR",
+      "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
+      "anchor": false,
+      "universeLabel": "trending pool: HKR / SOL",
+      "pool": {
+        "name": "HKR / SOL",
+        "reserveUsd": 20656.5691,
+        "volume24hUsd": 322988.573608655
+      },
+      "safety": 55,
+      "risk": 45,
+      "scoreRaw": 44,
+      "scoreOutOf": 80,
+      "verdict": "HIGHER RISK PROFILE — multiple failed checks; treat with caution.",
+      "reason": "Market cap is only $73.0K — small-cap, thin books, high slippage risk.",
+      "facts": {
+        "id": "hokori",
+        "name": "HOKORI",
+        "symbol": "HKR",
+        "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
+        "genesisDate": null,
+        "marketCapRank": 5948,
+        "priceUsd": 0.00009346,
+        "marketCapUsd": 73010,
+        "fullyDilutedValuationUsd": 73010,
+        "volume24hUsd": 278407,
+        "circulatingSupply": 781096970.289717,
+        "totalSupply": 781096970.289717,
+        "athUsd": 0.0002247,
+        "athChangePct": -58.40403,
+        "change24hPct": -55.36259,
+        "change30dPct": null,
+        "marketCount": 1,
+        "communityScore": null,
+        "developerScore": null,
+        "watchlistUsers": 12,
+        "sentimentUpPct": 100,
+        "homepage": "https://hokori.io"
+      },
+      "holderShares": {
+        "top1Share": 0.14778,
+        "top10Share": 0.35087900000000005,
+        "top20Share": null,
+        "accountsSeen": 10,
+        "source": "coingecko-onchain"
+      },
+      "mintInfo": {
+        "decimals": 6,
+        "supplyRaw": "781096970289717",
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "scoreBreakdown": {
+        "Market & liquidity": 10,
+        "Price behaviour": null,
+        "Holder concentration": 18.8,
+        "Mint & freeze safety": 15,
+        "Community interest": 0
+      },
+      "scoreWeights": {
+        "Market & liquidity": 30,
+        "Price behaviour": 20,
+        "Holder concentration": 25,
+        "Mint & freeze safety": 15,
+        "Community interest": 10
+      },
+      "checks": [
+        {
+          "name": "Market capitalisation",
+          "section": "Market & liquidity",
+          "status": "fail",
+          "value": 73010,
+          "detail": "< $100M — small-cap, high slippage risk.",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "24h volume / market cap",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 3.8132721544993835,
+          "detail": "381.33% daily turnover (pass ≥ 5%, warn ≥ 1%).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Listed markets (tickers)",
+          "section": "Market & liquidity",
+          "status": "fail",
+          "value": 1,
+          "detail": "Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10).",
+          "source": "CoinGecko tickers"
+        },
+        {
+          "name": "Top-10 accounts share of supply",
+          "section": "Holder concentration",
+          "status": "warn",
+          "value": 0.35087900000000005,
+          "detail": "35.1% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Largest account share",
+          "section": "Holder concentration",
+          "status": "pass",
+          "value": 0.14778,
+          "detail": "14.8% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Mint authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — no one can mint new supply.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "Freeze authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — holders cannot be frozen out of their tokens.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "CoinGecko watchlist users",
+          "section": "Community interest",
+          "status": "fail",
+          "value": 12,
+          "detail": "12 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k).",
+          "source": "CoinGecko coin data"
+        },
+        {
+          "name": "CoinGecko sentiment votes (up)",
+          "section": "Community interest",
+          "status": "info",
+          "value": 100,
+          "detail": "100% of CoinGecko votes are positive (informational — vote counts can be small).",
+          "source": "CoinGecko coin data"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CoinGecko coin by Solana contract",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/solana/contract/5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
+          "fetchedAt": "2026-12-07T08:51:39.201Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/hokori/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-07T08:51:39.429Z",
+          "fromCache": false
+        },
+        {
+          "label": "Solana RPC getAccountInfo (mint)",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-07T08:51:39.963Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko onchain top_holders",
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump/top_holders",
+          "fetchedAt": "2026-12-07T08:51:53.597Z",
+          "fromCache": false
+        }
+      ],
+      "generatedAt": "2026-12-07T08:51:53.598Z",
+      "memoMarkdown": "# Due-Diligence Memo — HOKORI (HKR)\n\nGenerated: 2026-12-07T08:51:53.598Z\nSolana mint: `5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump`\nCoinGecko id: `hokori` · market-cap rank #5948\n\n## Verdict\n**Score: 44 points (of 80 available — sections without data are excluded, see checklist) — HIGHER RISK PROFILE — multiple failed checks; treat with caution.**\n\n| Section | Weight | Points |\n|---|---|---|\n| Market & liquidity | 30 | 10 |\n| Price behaviour | 20 | n/a |\n| Holder concentration | 25 | 18.8 |\n| Mint & freeze safety | 15 | 15 |\n| Community interest | 10 | 0 |\n\n## Key figures\n- Price: $0.0000935 (24h -55.4%, 30d n/a)\n- Market cap: $73,010 · FDV: $73,010 · 24h volume: $278,407\n- ATH: $0.000225 (-58.4% from ATH)\n- Holder concentration: top-1 14.8% · top-10 35.1% · top-20 n/a (source publishes top 10 accounts) of supply\n- Mint authority: renounced (null) · Freeze authority: renounced (null) · decimals 6\n\n## Checklist\n| Check | Section | Status | Detail |\n|---|---|---|---|\n| Market capitalisation | Market & liquidity | FAIL | < $100M — small-cap, high slippage risk. |\n| 24h volume / market cap | Market & liquidity | PASS | 381.33% daily turnover (pass ≥ 5%, warn ≥ 1%). |\n| Listed markets (tickers) | Market & liquidity | FAIL | Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10). |\n| Top-10 accounts share of supply | Holder concentration | WARN | 35.1% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people. |\n| Largest account share | Holder concentration | PASS | 14.8% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people. |\n| Mint authority | Mint & freeze safety | PASS | Renounced — no one can mint new supply. |\n| Freeze authority | Mint & freeze safety | PASS | Renounced — holders cannot be frozen out of their tokens. |\n| CoinGecko watchlist users | Community interest | FAIL | 12 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k). |\n| CoinGecko sentiment votes (up) | Community interest | INFO | 100% of CoinGecko votes are positive (informational — vote counts can be small). |\n\n## Notes & caveats\n- Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.\n- Scores are a transparent rules checklist over public data — a research aid, not investment advice.\n- Data: CoinGecko API and Solana mainnet RPC. Figures are as of the fetch timestamps listed under Sources.\n\n## Sources\n- CoinGecko coin by Solana contract: https://pro-api.coingecko.com/api/v3/coins/solana/contract/5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump — fetched 2026-12-07T08:51:39.201Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/hokori/market_chart?vs_currency=usd&days=90 — fetched 2026-12-07T08:51:39.429Z\n- Solana RPC getAccountInfo (mint): https://api.mainnet-beta.solana.com — fetched 2026-12-07T08:51:39.963Z\n- CoinGecko onchain top_holders: https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump/top_holders — fetched 2026-12-07T08:51:53.597Z\n\nData provided by CoinGecko API and Solana mainnet RPC."
+    },
+    {
+      "id": "qustream",
+      "name": "QuStream",
+      "symbol": "QST",
+      "mint": "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump",
+      "anchor": false,
+      "universeLabel": "trending pool: QST / SOL",
+      "pool": {
+        "name": "QST / SOL",
+        "reserveUsd": 161025.4838,
+        "volume24hUsd": 342808.09116423
+      },
+      "safety": 55,
+      "risk": 45,
+      "scoreRaw": 55,
+      "scoreOutOf": 100,
+      "verdict": "MIXED PROFILE — material risks flagged below; deeper manual review warranted.",
+      "reason": "Market cap is only $2.5M — small-cap, thin books, high slippage risk.",
+      "facts": {
+        "id": "qustream",
+        "name": "QuStream",
+        "symbol": "QST",
+        "mint": "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump",
+        "genesisDate": null,
+        "marketCapRank": 1933,
+        "priceUsd": 0.00247747,
+        "marketCapUsd": 2477371,
+        "fullyDilutedValuationUsd": 2477371,
+        "volume24hUsd": 288000,
+        "circulatingSupply": 999954974.495759,
+        "totalSupply": 999954974.495759,
+        "athUsd": 0.02841684,
+        "athChangePct": -91.28168,
+        "change24hPct": -12.51768,
+        "change30dPct": 79.40823,
+        "marketCount": 4,
+        "communityScore": null,
+        "developerScore": null,
+        "watchlistUsers": 747,
+        "sentimentUpPct": 100,
+        "homepage": "https://qustream.com",
+        "volatility90d": 2.596696344129739,
+        "maxDrawdown90d": -0.5805978241097276,
+        "days": 91,
+        "firstClose": 0.0013228437929213245,
+        "lastClose": 0.002477499982168753
+      },
+      "holderShares": {
+        "top1Share": 0.111755,
+        "top10Share": 0.291831,
+        "top20Share": null,
+        "accountsSeen": 10,
+        "source": "coingecko-onchain"
+      },
+      "mintInfo": {
+        "decimals": 6,
+        "supplyRaw": "999954974495759",
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "scoreBreakdown": {
+        "Market & liquidity": 10,
+        "Price behaviour": 5,
+        "Holder concentration": 25,
+        "Mint & freeze safety": 15,
+        "Community interest": 0
+      },
+      "scoreWeights": {
+        "Market & liquidity": 30,
+        "Price behaviour": 20,
+        "Holder concentration": 25,
+        "Mint & freeze safety": 15,
+        "Community interest": 10
+      },
+      "checks": [
+        {
+          "name": "Market capitalisation",
+          "section": "Market & liquidity",
+          "status": "fail",
+          "value": 2477371,
+          "detail": "< $100M — small-cap, high slippage risk.",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "24h volume / market cap",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 0.11625226903842824,
+          "detail": "11.63% daily turnover (pass ≥ 5%, warn ≥ 1%).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Listed markets (tickers)",
+          "section": "Market & liquidity",
+          "status": "fail",
+          "value": 4,
+          "detail": "Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10).",
+          "source": "CoinGecko tickers"
+        },
+        {
+          "name": "Annualised volatility (90d)",
+          "section": "Price behaviour",
+          "status": "fail",
+          "value": 2.596696344129739,
+          "detail": "260% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "Max drawdown (90d)",
+          "section": "Price behaviour",
+          "status": "warn",
+          "value": -0.5805978241097276,
+          "detail": "-58.1% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "30d price change",
+          "section": "Price behaviour",
+          "status": "info",
+          "value": 79.40823,
+          "detail": "+79.4% over 30 days (informational, not scored as good/bad).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Top-10 accounts share of supply",
+          "section": "Holder concentration",
+          "status": "pass",
+          "value": 0.291831,
+          "detail": "29.2% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Largest account share",
+          "section": "Holder concentration",
+          "status": "pass",
+          "value": 0.111755,
+          "detail": "11.2% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Mint authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — no one can mint new supply.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "Freeze authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — holders cannot be frozen out of their tokens.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "CoinGecko watchlist users",
+          "section": "Community interest",
+          "status": "fail",
+          "value": 747,
+          "detail": "747 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k).",
+          "source": "CoinGecko coin data"
+        },
+        {
+          "name": "CoinGecko sentiment votes (up)",
+          "section": "Community interest",
+          "status": "info",
+          "value": 100,
+          "detail": "100% of CoinGecko votes are positive (informational — vote counts can be small).",
+          "source": "CoinGecko coin data"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CoinGecko coin by Solana contract",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/solana/contract/AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump",
+          "fetchedAt": "2026-12-07T08:50:55.325Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/qustream/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-07T08:50:55.642Z",
+          "fromCache": false
+        },
+        {
+          "label": "Solana RPC getAccountInfo (mint)",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-07T08:50:56.048Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko onchain top_holders",
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump/top_holders",
+          "fetchedAt": "2026-12-07T08:51:20.252Z",
+          "fromCache": false
+        }
+      ],
+      "generatedAt": "2026-12-07T08:51:20.253Z",
+      "memoMarkdown": "# Due-Diligence Memo — QuStream (QST)\n\nGenerated: 2026-12-07T08:51:20.253Z\nSolana mint: `AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump`\nCoinGecko id: `qustream` · market-cap rank #1933\n\n## Verdict\n**Score: 55 points / 100 — MIXED PROFILE — material risks flagged below; deeper manual review warranted.**\n\n| Section | Weight | Points |\n|---|---|---|\n| Market & liquidity | 30 | 10 |\n| Price behaviour | 20 | 5 |\n| Holder concentration | 25 | 25 |\n| Mint & freeze safety | 15 | 15 |\n| Community interest | 10 | 0 |\n\n## Key figures\n- Price: $0.00248 (24h -12.5%, 30d 79.4%)\n- Market cap: $2,477,371 · FDV: $2,477,371 · 24h volume: $288,000\n- ATH: $0.0284 (-91.3% from ATH)\n- 90d annualised volatility: 260% · max drawdown 90d: -58.1% (91 daily closes)\n- Holder concentration: top-1 11.2% · top-10 29.2% · top-20 n/a (source publishes top 10 accounts) of supply\n- Mint authority: renounced (null) · Freeze authority: renounced (null) · decimals 6\n\n## Checklist\n| Check | Section | Status | Detail |\n|---|---|---|---|\n| Market capitalisation | Market & liquidity | FAIL | < $100M — small-cap, high slippage risk. |\n| 24h volume / market cap | Market & liquidity | PASS | 11.63% daily turnover (pass ≥ 5%, warn ≥ 1%). |\n| Listed markets (tickers) | Market & liquidity | FAIL | Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10). |\n| Annualised volatility (90d) | Price behaviour | FAIL | 260% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%). |\n| Max drawdown (90d) | Price behaviour | WARN | -58.1% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%). |\n| 30d price change | Price behaviour | INFO | +79.4% over 30 days (informational, not scored as good/bad). |\n| Top-10 accounts share of supply | Holder concentration | PASS | 29.2% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people. |\n| Largest account share | Holder concentration | PASS | 11.2% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people. |\n| Mint authority | Mint & freeze safety | PASS | Renounced — no one can mint new supply. |\n| Freeze authority | Mint & freeze safety | PASS | Renounced — holders cannot be frozen out of their tokens. |\n| CoinGecko watchlist users | Community interest | FAIL | 747 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k). |\n| CoinGecko sentiment votes (up) | Community interest | INFO | 100% of CoinGecko votes are positive (informational — vote counts can be small). |\n\n## Notes & caveats\n- Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.\n- Scores are a transparent rules checklist over public data — a research aid, not investment advice.\n- Data: CoinGecko API and Solana mainnet RPC. Figures are as of the fetch timestamps listed under Sources.\n\n## Sources\n- CoinGecko coin by Solana contract: https://pro-api.coingecko.com/api/v3/coins/solana/contract/AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump — fetched 2026-12-07T08:50:55.325Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/qustream/market_chart?vs_currency=usd&days=90 — fetched 2026-12-07T08:50:55.642Z\n- Solana RPC getAccountInfo (mint): https://api.mainnet-beta.solana.com — fetched 2026-12-07T08:50:56.048Z\n- CoinGecko onchain top_holders: https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump/top_holders — fetched 2026-12-07T08:51:20.252Z\n\nData provided by CoinGecko API and Solana mainnet RPC."
+    },
+    {
+      "id": "stonk-3",
+      "name": "STONK",
+      "symbol": "STONK",
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "anchor": false,
+      "universeLabel": "trending pool: STONK / SOL",
+      "pool": {
+        "name": "STONK / SOL",
+        "reserveUsd": 825451.9155,
+        "volume24hUsd": 867719.633780925
+      },
+      "safety": 60,
+      "risk": 40,
+      "scoreRaw": 60,
+      "scoreOutOf": 100,
+      "verdict": "MIXED PROFILE — material risks flagged below; deeper manual review warranted.",
+      "reason": "Market cap is only $37.7M — small-cap, thin books, high slippage risk.",
+      "facts": {
+        "id": "stonk-3",
+        "name": "STONK",
+        "symbol": "STONK",
+        "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+        "genesisDate": null,
+        "marketCapRank": 443,
+        "priceUsd": 0.04960437,
+        "marketCapUsd": 37688570,
+        "fullyDilutedValuationUsd": 37688570,
+        "volume24hUsd": 3397775,
+        "circulatingSupply": 759790136.7273152,
+        "totalSupply": 759746734.3612238,
+        "athUsd": 0.401304,
+        "athChangePct": -87.6392,
+        "change24hPct": 2.12197,
+        "change30dPct": -50.95708,
+        "marketCount": 59,
+        "communityScore": null,
+        "developerScore": null,
+        "watchlistUsers": 7209,
+        "sentimentUpPct": 25,
+        "homepage": "https://www.stonkfun.xyz/",
+        "volatility90d": 2.918864019603439,
+        "maxDrawdown90d": -0.9154572898890944,
+        "days": 91,
+        "firstClose": 0.1782376785212615,
+        "lastClose": 0.04959678176929699
+      },
+      "holderShares": {
+        "top1Share": 0.058526999999999996,
+        "top10Share": 0.213359,
+        "top20Share": null,
+        "accountsSeen": 10,
+        "source": "coingecko-onchain"
+      },
+      "mintInfo": {
+        "decimals": 9,
+        "supplyRaw": "759736669037338474",
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "scoreBreakdown": {
+        "Market & liquidity": 20,
+        "Price behaviour": 0,
+        "Holder concentration": 25,
+        "Mint & freeze safety": 15,
+        "Community interest": 0
+      },
+      "scoreWeights": {
+        "Market & liquidity": 30,
+        "Price behaviour": 20,
+        "Holder concentration": 25,
+        "Mint & freeze safety": 15,
+        "Community interest": 10
+      },
+      "checks": [
+        {
+          "name": "Market capitalisation",
+          "section": "Market & liquidity",
+          "status": "fail",
+          "value": 37688570,
+          "detail": "< $100M — small-cap, high slippage risk.",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "24h volume / market cap",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 0.09015399098453457,
+          "detail": "9.02% daily turnover (pass ≥ 5%, warn ≥ 1%).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Listed markets (tickers)",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 59,
+          "detail": "Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10).",
+          "source": "CoinGecko tickers"
+        },
+        {
+          "name": "Annualised volatility (90d)",
+          "section": "Price behaviour",
+          "status": "fail",
+          "value": 2.918864019603439,
+          "detail": "292% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "Max drawdown (90d)",
+          "section": "Price behaviour",
+          "status": "fail",
+          "value": -0.9154572898890944,
+          "detail": "-91.5% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "30d price change",
+          "section": "Price behaviour",
+          "status": "info",
+          "value": -50.95708,
+          "detail": "-51.0% over 30 days (informational, not scored as good/bad).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Top-10 accounts share of supply",
+          "section": "Holder concentration",
+          "status": "pass",
+          "value": 0.213359,
+          "detail": "21.3% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Largest account share",
+          "section": "Holder concentration",
+          "status": "pass",
+          "value": 0.058526999999999996,
+          "detail": "5.9% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Mint authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — no one can mint new supply.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "Freeze authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — holders cannot be frozen out of their tokens.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "CoinGecko watchlist users",
+          "section": "Community interest",
+          "status": "fail",
+          "value": 7209,
+          "detail": "7,209 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k).",
+          "source": "CoinGecko coin data"
+        },
+        {
+          "name": "CoinGecko sentiment votes (up)",
+          "section": "Community interest",
+          "status": "info",
+          "value": 25,
+          "detail": "25% of CoinGecko votes are positive (informational — vote counts can be small).",
+          "source": "CoinGecko coin data"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CoinGecko coin by Solana contract",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/solana/contract/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+          "fetchedAt": "2026-12-07T08:50:39.242Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/stonk-3/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-07T08:50:39.583Z",
+          "fromCache": false
+        },
+        {
+          "label": "Solana RPC getAccountInfo (mint)",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-07T08:50:40.025Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko onchain top_holders",
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx/top_holders",
+          "fetchedAt": "2026-12-07T08:50:53.879Z",
+          "fromCache": false
+        }
+      ],
+      "generatedAt": "2026-12-07T08:50:53.880Z",
+      "memoMarkdown": "# Due-Diligence Memo — STONK (STONK)\n\nGenerated: 2026-12-07T08:50:53.880Z\nSolana mint: `6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx`\nCoinGecko id: `stonk-3` · market-cap rank #443\n\n## Verdict\n**Score: 60 points / 100 — MIXED PROFILE — material risks flagged below; deeper manual review warranted.**\n\n| Section | Weight | Points |\n|---|---|---|\n| Market & liquidity | 30 | 20 |\n| Price behaviour | 20 | 0 |\n| Holder concentration | 25 | 25 |\n| Mint & freeze safety | 15 | 15 |\n| Community interest | 10 | 0 |\n\n## Key figures\n- Price: $0.0496 (24h 2.1%, 30d -51.0%)\n- Market cap: $37,688,570 · FDV: $37,688,570 · 24h volume: $3,397,775\n- ATH: $0.401 (-87.6% from ATH)\n- 90d annualised volatility: 292% · max drawdown 90d: -91.5% (91 daily closes)\n- Holder concentration: top-1 5.9% · top-10 21.3% · top-20 n/a (source publishes top 10 accounts) of supply\n- Mint authority: renounced (null) · Freeze authority: renounced (null) · decimals 9\n\n## Checklist\n| Check | Section | Status | Detail |\n|---|---|---|---|\n| Market capitalisation | Market & liquidity | FAIL | < $100M — small-cap, high slippage risk. |\n| 24h volume / market cap | Market & liquidity | PASS | 9.02% daily turnover (pass ≥ 5%, warn ≥ 1%). |\n| Listed markets (tickers) | Market & liquidity | PASS | Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10). |\n| Annualised volatility (90d) | Price behaviour | FAIL | 292% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%). |\n| Max drawdown (90d) | Price behaviour | FAIL | -91.5% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%). |\n| 30d price change | Price behaviour | INFO | -51.0% over 30 days (informational, not scored as good/bad). |\n| Top-10 accounts share of supply | Holder concentration | PASS | 21.3% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people. |\n| Largest account share | Holder concentration | PASS | 5.9% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people. |\n| Mint authority | Mint & freeze safety | PASS | Renounced — no one can mint new supply. |\n| Freeze authority | Mint & freeze safety | PASS | Renounced — holders cannot be frozen out of their tokens. |\n| CoinGecko watchlist users | Community interest | FAIL | 7,209 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k). |\n| CoinGecko sentiment votes (up) | Community interest | INFO | 25% of CoinGecko votes are positive (informational — vote counts can be small). |\n\n## Notes & caveats\n- Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.\n- Scores are a transparent rules checklist over public data — a research aid, not investment advice.\n- Data: CoinGecko API and Solana mainnet RPC. Figures are as of the fetch timestamps listed under Sources.\n\n## Sources\n- CoinGecko coin by Solana contract: https://pro-api.coingecko.com/api/v3/coins/solana/contract/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx — fetched 2026-12-07T08:50:39.242Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/stonk-3/market_chart?vs_currency=usd&days=90 — fetched 2026-12-07T08:50:39.583Z\n- Solana RPC getAccountInfo (mint): https://api.mainnet-beta.solana.com — fetched 2026-12-07T08:50:40.025Z\n- CoinGecko onchain top_holders: https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx/top_holders — fetched 2026-12-07T08:50:53.879Z\n\nData provided by CoinGecko API and Solana mainnet RPC."
+    },
+    {
+      "id": "jupiter-exchange-solana",
+      "name": "Jupiter",
+      "symbol": "JUP",
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "anchor": true,
+      "universeLabel": "JUP (anchor)",
+      "pool": null,
+      "safety": 66,
+      "risk": 34,
+      "scoreRaw": 66,
+      "scoreOutOf": 100,
+      "verdict": "MIXED PROFILE — material risks flagged below; deeper manual review warranted.",
+      "reason": "Top-10 accounts hold 64.7% of supply — heavy concentration in a few wallets.",
+      "facts": {
+        "id": "jupiter-exchange-solana",
+        "name": "Jupiter",
+        "symbol": "JUP",
+        "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+        "genesisDate": null,
+        "marketCapRank": 80,
+        "priceUsd": 0.212926,
+        "marketCapUsd": 706466117,
+        "fullyDilutedValuationUsd": 1460339809,
+        "volume24hUsd": 55383088,
+        "circulatingSupply": 3319369204.37,
+        "totalSupply": 6861485465.182749,
+        "athUsd": 2,
+        "athChangePct": -89.35378,
+        "change24hPct": 10.46991,
+        "change30dPct": -12.20509,
+        "marketCount": 100,
+        "communityScore": null,
+        "developerScore": null,
+        "watchlistUsers": 139016,
+        "sentimentUpPct": 66.67,
+        "homepage": null,
+        "volatility90d": 1.0963110151489157,
+        "maxDrawdown90d": -0.4945843560397998,
+        "days": 91,
+        "firstClose": 0.2413720120496348,
+        "lastClose": 0.21294596563019275
+      },
+      "holderShares": {
+        "top1Share": 0.24776,
+        "top10Share": 0.646818,
+        "top20Share": null,
+        "accountsSeen": 10,
+        "source": "coingecko-onchain"
+      },
+      "mintInfo": {
+        "decimals": 6,
+        "supplyRaw": "6861485377971785",
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "scoreBreakdown": {
+        "Market & liquidity": 25,
+        "Price behaviour": 10,
+        "Holder concentration": 6.3,
+        "Mint & freeze safety": 15,
+        "Community interest": 10
+      },
+      "scoreWeights": {
+        "Market & liquidity": 30,
+        "Price behaviour": 20,
+        "Holder concentration": 25,
+        "Mint & freeze safety": 15,
+        "Community interest": 10
+      },
+      "checks": [
+        {
+          "name": "Market capitalisation",
+          "section": "Market & liquidity",
+          "status": "warn",
+          "value": 706466117,
+          "detail": "$100M–$1B — mid-cap, thinner books.",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "24h volume / market cap",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 0.0783945424519206,
+          "detail": "7.84% daily turnover (pass ≥ 5%, warn ≥ 1%).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Listed markets (tickers)",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 100,
+          "detail": "Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10).",
+          "source": "CoinGecko tickers"
+        },
+        {
+          "name": "Annualised volatility (90d)",
+          "section": "Price behaviour",
+          "status": "warn",
+          "value": 1.0963110151489157,
+          "detail": "110% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "Max drawdown (90d)",
+          "section": "Price behaviour",
+          "status": "warn",
+          "value": -0.4945843560397998,
+          "detail": "-49.5% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "30d price change",
+          "section": "Price behaviour",
+          "status": "info",
+          "value": -12.20509,
+          "detail": "-12.2% over 30 days (informational, not scored as good/bad).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Top-10 accounts share of supply",
+          "section": "Holder concentration",
+          "status": "fail",
+          "value": 0.646818,
+          "detail": "64.7% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Largest account share",
+          "section": "Holder concentration",
+          "status": "warn",
+          "value": 0.24776,
+          "detail": "24.8% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Mint authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — no one can mint new supply.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "Freeze authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — holders cannot be frozen out of their tokens.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "CoinGecko watchlist users",
+          "section": "Community interest",
+          "status": "pass",
+          "value": 139016,
+          "detail": "139,016 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k).",
+          "source": "CoinGecko coin data"
+        },
+        {
+          "name": "CoinGecko sentiment votes (up)",
+          "section": "Community interest",
+          "status": "info",
+          "value": 66.67,
+          "detail": "66.67% of CoinGecko votes are positive (informational — vote counts can be small).",
+          "source": "CoinGecko coin data"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CoinGecko coin by Solana contract",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/solana/contract/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+          "fetchedAt": "2026-12-07T08:52:12.683Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-07T08:52:12.938Z",
+          "fromCache": false
+        },
+        {
+          "label": "Solana RPC getAccountInfo (mint)",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-07T08:52:13.545Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko onchain top_holders",
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/top_holders",
+          "fetchedAt": "2026-12-07T08:52:27.268Z",
+          "fromCache": false
+        }
+      ],
+      "generatedAt": "2026-12-07T08:52:27.269Z",
+      "memoMarkdown": "# Due-Diligence Memo — Jupiter (JUP)\n\nGenerated: 2026-12-07T08:52:27.269Z\nSolana mint: `JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN`\nCoinGecko id: `jupiter-exchange-solana` · market-cap rank #80\n\n## Verdict\n**Score: 66 points / 100 — MIXED PROFILE — material risks flagged below; deeper manual review warranted.**\n\n| Section | Weight | Points |\n|---|---|---|\n| Market & liquidity | 30 | 25 |\n| Price behaviour | 20 | 10 |\n| Holder concentration | 25 | 6.3 |\n| Mint & freeze safety | 15 | 15 |\n| Community interest | 10 | 10 |\n\n## Key figures\n- Price: $0.213 (24h 10.5%, 30d -12.2%)\n- Market cap: $706,466,117 · FDV: $1,460,339,809 · 24h volume: $55,383,088\n- ATH: $2 (-89.4% from ATH)\n- 90d annualised volatility: 110% · max drawdown 90d: -49.5% (91 daily closes)\n- Holder concentration: top-1 24.8% · top-10 64.7% · top-20 n/a (source publishes top 10 accounts) of supply\n- Mint authority: renounced (null) · Freeze authority: renounced (null) · decimals 6\n\n## Checklist\n| Check | Section | Status | Detail |\n|---|---|---|---|\n| Market capitalisation | Market & liquidity | WARN | $100M–$1B — mid-cap, thinner books. |\n| 24h volume / market cap | Market & liquidity | PASS | 7.84% daily turnover (pass ≥ 5%, warn ≥ 1%). |\n| Listed markets (tickers) | Market & liquidity | PASS | Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10). |\n| Annualised volatility (90d) | Price behaviour | WARN | 110% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%). |\n| Max drawdown (90d) | Price behaviour | WARN | -49.5% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%). |\n| 30d price change | Price behaviour | INFO | -12.2% over 30 days (informational, not scored as good/bad). |\n| Top-10 accounts share of supply | Holder concentration | FAIL | 64.7% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people. |\n| Largest account share | Holder concentration | WARN | 24.8% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people. |\n| Mint authority | Mint & freeze safety | PASS | Renounced — no one can mint new supply. |\n| Freeze authority | Mint & freeze safety | PASS | Renounced — holders cannot be frozen out of their tokens. |\n| CoinGecko watchlist users | Community interest | PASS | 139,016 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k). |\n| CoinGecko sentiment votes (up) | Community interest | INFO | 66.67% of CoinGecko votes are positive (informational — vote counts can be small). |\n\n## Notes & caveats\n- Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.\n- Scores are a transparent rules checklist over public data — a research aid, not investment advice.\n- Data: CoinGecko API and Solana mainnet RPC. Figures are as of the fetch timestamps listed under Sources.\n\n## Sources\n- CoinGecko coin by Solana contract: https://pro-api.coingecko.com/api/v3/coins/solana/contract/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN — fetched 2026-12-07T08:52:12.683Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana/market_chart?vs_currency=usd&days=90 — fetched 2026-12-07T08:52:12.938Z\n- Solana RPC getAccountInfo (mint): https://api.mainnet-beta.solana.com — fetched 2026-12-07T08:52:13.545Z\n- CoinGecko onchain top_holders: https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/top_holders — fetched 2026-12-07T08:52:27.268Z\n\nData provided by CoinGecko API and Solana mainnet RPC."
+    },
+    {
+      "id": "usd-coin",
+      "name": "USDC",
+      "symbol": "USDC",
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "anchor": true,
+      "universeLabel": "USDC (anchor)",
+      "pool": null,
+      "safety": 76,
+      "risk": 24,
+      "scoreRaw": 76,
+      "scoreOutOf": 100,
+      "verdict": "LOWER RISK PROFILE — passes most checks; still verify the flagged items yourself.",
+      "reason": "Mint authority is still active — the issuer can print new supply at will.",
+      "facts": {
+        "id": "usd-coin",
+        "name": "USDC",
+        "symbol": "USDC",
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "genesisDate": null,
+        "marketCapRank": 4,
+        "priceUsd": 0.999753,
+        "marketCapUsd": 68907274704,
+        "fullyDilutedValuationUsd": 68963048167,
+        "volume24hUsd": 16644389125,
+        "circulatingSupply": 68922801346.55559,
+        "totalSupply": 68978587376.59558,
+        "athUsd": 1.043,
+        "athChangePct": -4.18908,
+        "change24hPct": 0.00733,
+        "change30dPct": 0.0065,
+        "marketCount": 100,
+        "communityScore": null,
+        "developerScore": null,
+        "watchlistUsers": 263273,
+        "sentimentUpPct": 25,
+        "homepage": "https://www.circle.com/en/usdc",
+        "volatility90d": 0.0032829383170680086,
+        "maxDrawdown90d": -0.0009417398086972728,
+        "days": 91,
+        "firstClose": 0.9999854086979422,
+        "lastClose": 0.9997678420338004
+      },
+      "holderShares": {
+        "top1Share": 0.181842,
+        "top10Share": 0.391383,
+        "top20Share": null,
+        "accountsSeen": 10,
+        "source": "coingecko-onchain"
+      },
+      "mintInfo": {
+        "decimals": 6,
+        "supplyRaw": "8163260886305907",
+        "mintAuthority": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
+        "freezeAuthority": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar"
+      },
+      "scoreBreakdown": {
+        "Market & liquidity": 30,
+        "Price behaviour": 20,
+        "Holder concentration": 12.5,
+        "Mint & freeze safety": 3.8,
+        "Community interest": 10
+      },
+      "scoreWeights": {
+        "Market & liquidity": 30,
+        "Price behaviour": 20,
+        "Holder concentration": 25,
+        "Mint & freeze safety": 15,
+        "Community interest": 10
+      },
+      "checks": [
+        {
+          "name": "Market capitalisation",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 68907274704,
+          "detail": "≥ $1B — large-cap for a Solana token.",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "24h volume / market cap",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 0.24154763334492765,
+          "detail": "24.15% daily turnover (pass ≥ 5%, warn ≥ 1%).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Listed markets (tickers)",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 100,
+          "detail": "Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10).",
+          "source": "CoinGecko tickers"
+        },
+        {
+          "name": "Annualised volatility (90d)",
+          "section": "Price behaviour",
+          "status": "pass",
+          "value": 0.0032829383170680086,
+          "detail": "0% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "Max drawdown (90d)",
+          "section": "Price behaviour",
+          "status": "pass",
+          "value": -0.0009417398086972728,
+          "detail": "-0.1% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "30d price change",
+          "section": "Price behaviour",
+          "status": "info",
+          "value": 0.0065,
+          "detail": "+0.0% over 30 days (informational, not scored as good/bad).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Top-10 accounts share of supply",
+          "section": "Holder concentration",
+          "status": "warn",
+          "value": 0.391383,
+          "detail": "39.1% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Largest account share",
+          "section": "Holder concentration",
+          "status": "warn",
+          "value": 0.181842,
+          "detail": "18.2% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Mint authority",
+          "section": "Mint & freeze safety",
+          "status": "fail",
+          "value": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
+          "detail": "ACTIVE (BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG) — supply can be inflated by the authority holder.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "Freeze authority",
+          "section": "Mint & freeze safety",
+          "status": "warn",
+          "value": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar",
+          "detail": "ACTIVE (7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar) — the authority can freeze token accounts.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "CoinGecko watchlist users",
+          "section": "Community interest",
+          "status": "pass",
+          "value": 263273,
+          "detail": "263,273 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k).",
+          "source": "CoinGecko coin data"
+        },
+        {
+          "name": "CoinGecko sentiment votes (up)",
+          "section": "Community interest",
+          "status": "info",
+          "value": 25,
+          "detail": "25% of CoinGecko votes are positive (informational — vote counts can be small).",
+          "source": "CoinGecko coin data"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CoinGecko coin by Solana contract",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/solana/contract/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "fetchedAt": "2026-12-07T08:52:28.674Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/usd-coin/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-07T08:52:28.918Z",
+          "fromCache": false
+        },
+        {
+          "label": "Solana RPC getAccountInfo (mint)",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-07T08:52:29.451Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko onchain top_holders",
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/top_holders",
+          "fetchedAt": "2026-12-07T08:52:43.173Z",
+          "fromCache": false
+        }
+      ],
+      "generatedAt": "2026-12-07T08:52:43.174Z",
+      "memoMarkdown": "# Due-Diligence Memo — USDC (USDC)\n\nGenerated: 2026-12-07T08:52:43.174Z\nSolana mint: `EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v`\nCoinGecko id: `usd-coin` · market-cap rank #4\n\n## Verdict\n**Score: 76 points / 100 — LOWER RISK PROFILE — passes most checks; still verify the flagged items yourself.**\n\n| Section | Weight | Points |\n|---|---|---|\n| Market & liquidity | 30 | 30 |\n| Price behaviour | 20 | 20 |\n| Holder concentration | 25 | 12.5 |\n| Mint & freeze safety | 15 | 3.8 |\n| Community interest | 10 | 10 |\n\n## Key figures\n- Price: $1.00 (24h 0.0%, 30d 0.0%)\n- Market cap: $68,907,274,704 · FDV: $68,963,048,167 · 24h volume: $16,644,389,125\n- ATH: $1.043 (-4.2% from ATH)\n- 90d annualised volatility: 0% · max drawdown 90d: -0.1% (91 daily closes)\n- Holder concentration: top-1 18.2% · top-10 39.1% · top-20 n/a (source publishes top 10 accounts) of supply\n- Mint authority: BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG · Freeze authority: 7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar · decimals 6\n\n## Checklist\n| Check | Section | Status | Detail |\n|---|---|---|---|\n| Market capitalisation | Market & liquidity | PASS | ≥ $1B — large-cap for a Solana token. |\n| 24h volume / market cap | Market & liquidity | PASS | 24.15% daily turnover (pass ≥ 5%, warn ≥ 1%). |\n| Listed markets (tickers) | Market & liquidity | PASS | Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10). |\n| Annualised volatility (90d) | Price behaviour | PASS | 0% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%). |\n| Max drawdown (90d) | Price behaviour | PASS | -0.1% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%). |\n| 30d price change | Price behaviour | INFO | +0.0% over 30 days (informational, not scored as good/bad). |\n| Top-10 accounts share of supply | Holder concentration | WARN | 39.1% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people. |\n| Largest account share | Holder concentration | WARN | 18.2% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people. |\n| Mint authority | Mint & freeze safety | FAIL | ACTIVE (BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG) — supply can be inflated by the authority holder. |\n| Freeze authority | Mint & freeze safety | WARN | ACTIVE (7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar) — the authority can freeze token accounts. |\n| CoinGecko watchlist users | Community interest | PASS | 263,273 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k). |\n| CoinGecko sentiment votes (up) | Community interest | INFO | 25% of CoinGecko votes are positive (informational — vote counts can be small). |\n\n## Notes & caveats\n- Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.\n- Scores are a transparent rules checklist over public data — a research aid, not investment advice.\n- Data: CoinGecko API and Solana mainnet RPC. Figures are as of the fetch timestamps listed under Sources.\n\n## Sources\n- CoinGecko coin by Solana contract: https://pro-api.coingecko.com/api/v3/coins/solana/contract/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v — fetched 2026-12-07T08:52:28.674Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/usd-coin/market_chart?vs_currency=usd&days=90 — fetched 2026-12-07T08:52:28.918Z\n- Solana RPC getAccountInfo (mint): https://api.mainnet-beta.solana.com — fetched 2026-12-07T08:52:29.451Z\n- CoinGecko onchain top_holders: https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/top_holders — fetched 2026-12-07T08:52:43.173Z\n\nData provided by CoinGecko API and Solana mainnet RPC."
+    },
+    {
+      "id": "bonk",
+      "name": "Bonk",
+      "symbol": "BONK",
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "anchor": true,
+      "universeLabel": "BONK (anchor)",
+      "pool": null,
+      "safety": 79,
+      "risk": 21,
+      "scoreRaw": 79,
+      "scoreOutOf": 100,
+      "verdict": "LOWER RISK PROFILE — passes most checks; still verify the flagged items yourself.",
+      "reason": "Top-10 accounts hold 40.8% of supply — heavy concentration in a few wallets.",
+      "facts": {
+        "id": "bonk",
+        "name": "Bonk",
+        "symbol": "BONK",
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "genesisDate": null,
+        "marketCapRank": 155,
+        "priceUsd": 0.00000199,
+        "marketCapUsd": 174906443,
+        "fullyDilutedValuationUsd": 174906443,
+        "volume24hUsd": 24048633,
+        "circulatingSupply": 87994262512920.11,
+        "totalSupply": 87994262512920.11,
+        "athUsd": 0.00005825,
+        "athChangePct": -96.59003,
+        "change24hPct": 12.96507,
+        "change30dPct": -29.85327,
+        "marketCount": 100,
+        "communityScore": null,
+        "developerScore": null,
+        "watchlistUsers": 209899,
+        "sentimentUpPct": 60,
+        "homepage": "https://www.bonkcoin.com/",
+        "volatility90d": 0.9740258603273976,
+        "maxDrawdown90d": -0.5607574987740314,
+        "days": 91,
+        "firstClose": 0.000003049628600018129,
+        "lastClose": 0.000001983042467184701
+      },
+      "holderShares": {
+        "top1Share": 0.10395099999999999,
+        "top10Share": 0.407816,
+        "top20Share": null,
+        "accountsSeen": 10,
+        "source": "coingecko-onchain"
+      },
+      "mintInfo": {
+        "decimals": 5,
+        "supplyRaw": "8799426251292011954",
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "scoreBreakdown": {
+        "Market & liquidity": 25,
+        "Price behaviour": 10,
+        "Holder concentration": 18.8,
+        "Mint & freeze safety": 15,
+        "Community interest": 10
+      },
+      "scoreWeights": {
+        "Market & liquidity": 30,
+        "Price behaviour": 20,
+        "Holder concentration": 25,
+        "Mint & freeze safety": 15,
+        "Community interest": 10
+      },
+      "checks": [
+        {
+          "name": "Market capitalisation",
+          "section": "Market & liquidity",
+          "status": "warn",
+          "value": 174906443,
+          "detail": "$100M–$1B — mid-cap, thinner books.",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "24h volume / market cap",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 0.13749426600596984,
+          "detail": "13.75% daily turnover (pass ≥ 5%, warn ≥ 1%).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Listed markets (tickers)",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 100,
+          "detail": "Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10).",
+          "source": "CoinGecko tickers"
+        },
+        {
+          "name": "Annualised volatility (90d)",
+          "section": "Price behaviour",
+          "status": "warn",
+          "value": 0.9740258603273976,
+          "detail": "97% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "Max drawdown (90d)",
+          "section": "Price behaviour",
+          "status": "warn",
+          "value": -0.5607574987740314,
+          "detail": "-56.1% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "30d price change",
+          "section": "Price behaviour",
+          "status": "info",
+          "value": -29.85327,
+          "detail": "-29.9% over 30 days (informational, not scored as good/bad).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Top-10 accounts share of supply",
+          "section": "Holder concentration",
+          "status": "warn",
+          "value": 0.407816,
+          "detail": "40.8% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Largest account share",
+          "section": "Holder concentration",
+          "status": "pass",
+          "value": 0.10395099999999999,
+          "detail": "10.4% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Mint authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — no one can mint new supply.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "Freeze authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — holders cannot be frozen out of their tokens.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "CoinGecko watchlist users",
+          "section": "Community interest",
+          "status": "pass",
+          "value": 209899,
+          "detail": "209,899 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k).",
+          "source": "CoinGecko coin data"
+        },
+        {
+          "name": "CoinGecko sentiment votes (up)",
+          "section": "Community interest",
+          "status": "info",
+          "value": 60,
+          "detail": "60% of CoinGecko votes are positive (informational — vote counts can be small).",
+          "source": "CoinGecko coin data"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CoinGecko coin by Solana contract",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/solana/contract/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+          "fetchedAt": "2026-12-07T08:51:56.535Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/bonk/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-07T08:51:56.805Z",
+          "fromCache": false
+        },
+        {
+          "label": "Solana RPC getAccountInfo (mint)",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-07T08:51:57.359Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko onchain top_holders",
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/top_holders",
+          "fetchedAt": "2026-12-07T08:52:11.129Z",
+          "fromCache": false
+        }
+      ],
+      "generatedAt": "2026-12-07T08:52:11.129Z",
+      "memoMarkdown": "# Due-Diligence Memo — Bonk (BONK)\n\nGenerated: 2026-12-07T08:52:11.129Z\nSolana mint: `DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263`\nCoinGecko id: `bonk` · market-cap rank #155\n\n## Verdict\n**Score: 79 points / 100 — LOWER RISK PROFILE — passes most checks; still verify the flagged items yourself.**\n\n| Section | Weight | Points |\n|---|---|---|\n| Market & liquidity | 30 | 25 |\n| Price behaviour | 20 | 10 |\n| Holder concentration | 25 | 18.8 |\n| Mint & freeze safety | 15 | 15 |\n| Community interest | 10 | 10 |\n\n## Key figures\n- Price: $0.00000199 (24h 13.0%, 30d -29.9%)\n- Market cap: $174,906,443 · FDV: $174,906,443 · 24h volume: $24,048,633\n- ATH: $0.0000582 (-96.6% from ATH)\n- 90d annualised volatility: 97% · max drawdown 90d: -56.1% (91 daily closes)\n- Holder concentration: top-1 10.4% · top-10 40.8% · top-20 n/a (source publishes top 10 accounts) of supply\n- Mint authority: renounced (null) · Freeze authority: renounced (null) · decimals 5\n\n## Checklist\n| Check | Section | Status | Detail |\n|---|---|---|---|\n| Market capitalisation | Market & liquidity | WARN | $100M–$1B — mid-cap, thinner books. |\n| 24h volume / market cap | Market & liquidity | PASS | 13.75% daily turnover (pass ≥ 5%, warn ≥ 1%). |\n| Listed markets (tickers) | Market & liquidity | PASS | Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10). |\n| Annualised volatility (90d) | Price behaviour | WARN | 97% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%). |\n| Max drawdown (90d) | Price behaviour | WARN | -56.1% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%). |\n| 30d price change | Price behaviour | INFO | -29.9% over 30 days (informational, not scored as good/bad). |\n| Top-10 accounts share of supply | Holder concentration | WARN | 40.8% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people. |\n| Largest account share | Holder concentration | PASS | 10.4% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people. |\n| Mint authority | Mint & freeze safety | PASS | Renounced — no one can mint new supply. |\n| Freeze authority | Mint & freeze safety | PASS | Renounced — holders cannot be frozen out of their tokens. |\n| CoinGecko watchlist users | Community interest | PASS | 209,899 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k). |\n| CoinGecko sentiment votes (up) | Community interest | INFO | 60% of CoinGecko votes are positive (informational — vote counts can be small). |\n\n## Notes & caveats\n- Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.\n- Scores are a transparent rules checklist over public data — a research aid, not investment advice.\n- Data: CoinGecko API and Solana mainnet RPC. Figures are as of the fetch timestamps listed under Sources.\n\n## Sources\n- CoinGecko coin by Solana contract: https://pro-api.coingecko.com/api/v3/coins/solana/contract/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 — fetched 2026-12-07T08:51:56.535Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/bonk/market_chart?vs_currency=usd&days=90 — fetched 2026-12-07T08:51:56.805Z\n- Solana RPC getAccountInfo (mint): https://api.mainnet-beta.solana.com — fetched 2026-12-07T08:51:57.359Z\n- CoinGecko onchain top_holders: https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/top_holders — fetched 2026-12-07T08:52:11.129Z\n\nData provided by CoinGecko API and Solana mainnet RPC."
+    }
+  ],
+  "failures": [
+    {
+      "label": "trending pool: QBTC / SOL",
+      "error": "CoinGecko API 404 for /coins/solana/contract/6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump: {\"error\":\"coin not found\"}"
+    },
+    {
+      "label": "trending pool: BITCOINER / WBTC",
+      "error": "CoinGecko API 404 for /coins/solana/contract/CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH: {\"error\":\"coin not found\"}"
+    },
+    {
+      "label": "trending pool: Jesus / SOL",
+      "error": "CoinGecko API 404 for /coins/solana/contract/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump: {\"error\":\"coin not found\"}"
+    }
+  ]
+}
