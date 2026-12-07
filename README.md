@@ -23,8 +23,35 @@ each with a one-line reason a reader can verify in the token's full memo.
   (serves the latest board; `/api/leaderboard` returns it as JSON;
   `/api/dd?mint=<address>` runs a single-token memo live).
 - **Today's digest:** [reports/2026-12-07/digest.md](reports/2026-12-07/digest.md)
-- **Screenshots:** see the hosted demo above (the leaderboard and per-token
-  memo pages are the product's two views).
+- **Demo video (≤ 3 min):** [video/risk-radar-demo.mp4](video/risk-radar-demo.mp4)
+  — screen walkthrough of the live demo (leaderboard → AVA memo →
+  calibration anchors → daily digest), narrated in English. Not yet on
+  YouTube; upload as unlisted before filing.
+- **Screenshots:** see below.
+
+## Screenshots
+
+Captured 2026-12-07 from the hosted demo
+(https://rongt9161-oss.github.io/coingecko-risk-radar/).
+
+![Leaderboard — 9 tokens ranked riskiest first](assets/screenshots/01-leaderboard.png)
+
+*The leaderboard: AVA riskiest at 59, BONK safest at 21.*
+
+![AVA memo — full scored checklist](assets/screenshots/02-token-ava.png)
+
+*AVA's memo page: every check, pass / warn / fail, with the numbers and
+sources behind each one.*
+
+![Daily digest — riskiest and safest on one page](assets/screenshots/03-digest.png)
+
+*The daily digest: the riskiest tokens and the 3 safest, with the full
+board.*
+
+![USDC memo — calibration anchor, mint + freeze still active](assets/screenshots/04-token-usdc.png)
+
+*USDC's memo page: the calibration anchor that still flags active mint
+and freeze authority.*
 
 ## Today's board (real run, 2026-12-07)
 

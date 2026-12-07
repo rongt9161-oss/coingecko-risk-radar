@@ -86,12 +86,15 @@ the onchain trending-pools endpoint lists them before the coin API does.
    (`main`, `/docs`), commit RESULTS.md + SUBMISSION.md, verify the
    hosted demo loads.
 2. **Demo video ≤ 3 min** (required by the track): leaderboard → one
-   token's memo → digest. Not yet recorded; needs a browser/recording
-   session (track 1's video was made the same way). YouTube unlisted,
-   like track 1.
-3. **2–4 screenshots** for the README's Screenshots section (capture
-   from the hosted demo once Pages is live; no browser was available in
-   this build session).
+   token's memo → digest. ✅ DONE 2026-12-07: recorded, narrated and
+   assembled locally — `video/risk-radar-demo.mp4` (**100.6 s**, 1280×720,
+   H.264 + AAC narration, burned-in captions; narration script:
+   `video/narration-script.md`). Still pending: upload to YouTube as
+   unlisted, like track 1.
+3. **2–4 screenshots** for the README's Screenshots section. ✅ DONE
+   2026-12-07: 4 screenshots captured from the hosted demo and added to
+   `assets/screenshots/` + the README's new Screenshots section
+   (leaderboard, AVA memo, daily digest, USDC memo).
 4. Re-confirm Superteam Earn full terms at submit time (per PLAN.md —
    they could not be read in full during planning).
 5. File on the Analytics listing via the human account
